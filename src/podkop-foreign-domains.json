@@ -991,6 +991,7 @@
         "oaistatic.com",
         "oaistatsig.com",
         "oaiusercontent.com",
+        "oauth.telegram.org",
         "ocbase.com",
         "ocul.us",
         "oculus-china.com",
@@ -1153,7 +1154,6 @@
         "second-ns.com",
         "second-ns.de",
         "security.telegram.org",
-        "seller-us.tiktok.com",
         "sentry.hetzner.company",
         "seriesgraph.com",
         "servd-anthropic-website.b-cdn.net",
@@ -1420,8 +1420,7 @@
         "zerotier.com",
         "zeus.telegram.org",
         "zuckerberg.com",
-        "zuckerberg.net",
-        "zws4-1.web.telegram.org"
+        "zuckerberg.net"
       ]
     }
   ]
