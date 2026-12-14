@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:35:14.274176+00:00",
+  "generated_at": "2026-12-14T14:03:36.596571+00:00",
   "outputs": [
     {
       "name": "podkop-russia-domains",
@@ -40,11 +40,11 @@
     {
       "name": "podkop-foreign-domains",
       "kind": "domain",
-      "domain_count": 1419,
+      "domain_count": 1422,
       "remote_count": 1144,
       "local_count": 255,
       "resolved_count": 0,
-      "discovered_count": 106,
+      "discovered_count": 109,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/hodca.lst",
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Services/cloudflare.lst",
@@ -97,7 +97,7 @@
             "tiktok.com",
             "windsurf.com"
           ],
-          "added_count": 106,
+          "added_count": 109,
           "warnings": []
         },
         {
@@ -115,10 +115,10 @@
     {
       "name": "podkop-foreign-subnets",
       "kind": "subnet",
-      "domain_count": 10927,
-      "remote_count": 10323,
+      "domain_count": 10977,
+      "remote_count": 10324,
       "local_count": 436,
-      "resolved_count": 198,
+      "resolved_count": 246,
       "discovered_count": 0,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/cloudfront.lst",
