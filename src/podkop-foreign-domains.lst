@@ -73,11 +73,13 @@ antspace.dev
 api-docs.telegram.org
 api.anthropic.com
 api.openai.com
+api.qwen.ai
 api.t.me
 api.telegram.org
 api1.telegram.org
 api2.telegram.org
 api3.telegram.org
+aplus.qwen.ai
 apollo.telegram.org
 archlinux.org
 ares.telegram.org
@@ -130,6 +132,7 @@ awsstatic.com
 awsthinkbox.com
 awstrack.me
 awswaf.com
+bds-sg.byteoversea.com
 beamng.com
 beatmods.com
 beatsaver.com
@@ -206,6 +209,7 @@ channels.telegram.org
 chat.com
 chat.openai.com
 chat.openai.com.cdn.cloudflare.net
+chat.qwen.ai
 chatbotclaude.com
 chatgpt.com
 chatgpt.livekit.cloud
@@ -289,6 +293,7 @@ cloudns.net
 clubtv.pro
 cms-twdigitalassets.com
 cochrane.org
+coder.qwen.ai
 coderabbit.ai
 codex.openai.com
 comments.app
@@ -353,11 +358,12 @@ edx.org
 elasticbeanstalk.com
 elsevier.com
 elsevier.com.cdn.cloudflare.net
-email-v3.openrouter.ai
 email.telegram.org
 encryptedsni.com
+enewspaper.telegram.com
 enterprise.telegram.org
 eshop.nintendo.net
+eu.telegram.com
 every1dns.net
 expresswifi.com
 ezgif.com
@@ -722,6 +728,7 @@ friendfeed-media.com
 friendfeed.com
 friendfeedmedia.com
 friendlyelec.com
+frontier.byteoversea.com
 fsacebok.com
 fscebook.com
 ftp.telegram.org
@@ -732,6 +739,7 @@ fwupd.org
 gacebook.com
 galaxy.ansible.com
 gameroom.com
+gecko-sg.byteoversea.com
 geekbench.com
 gfacecbook.com
 gitlab.com
@@ -882,6 +890,7 @@ l10n.telegram.org
 lang.telegram.org
 learn.chatgpt.com
 lenso.ai
+lf16-tcc-tos-i18n.byteoversea.com
 libria.fun
 lifeforge.dev
 linkedin.com
@@ -898,6 +907,7 @@ llhost.eu
 lnstagram-help.com
 local.telegram.org
 localsend.org
+log.byteoversea.com
 login-account.net
 login.telegram.org
 lowendtalk.com
@@ -907,6 +917,7 @@ macos.telegram.org
 magicalchemy.org
 mail.telegram.org
 makeitopen.com
+maliva-mcs.byteoversea.com
 manager.telegram.org
 manjaro.org
 marketplace.windsurf.com
@@ -931,9 +942,11 @@ metaaivm.com
 metrics.telegram.org
 midentsolutions.com
 mirror.chaotic.cx
+mmm.byteoversea.com
 mobile.telegram.org
 mobilefacebook.com
 mock-whatsapp-api.staging.livekit.cloud
+mon-va.byteoversea.com
 moneywithfacebook.com
 mongodb.com
 monitor.telegram.org
@@ -949,10 +962,12 @@ nbabot.net
 netbird.io
 news.telegram.org
 newsfeed.com
+newsletter.telegram.com
 nextcloud.com
 nextdirect.com
 nextstop.com
 nexusmods.com
+ngcc.byteoversea.com
 nginxconfig.io
 nicegram.app
 nintendo.com
@@ -1031,6 +1046,7 @@ parse.com
 passport.telegram.org
 pastebin.com
 patterns.dev
+pc-mon-va.byteoversea.com
 pdfcoffee.com
 periscope.tv
 persistent.oaistatic.com
@@ -1048,6 +1064,7 @@ playstationcloud.com
 pluto.telegram.org
 pop.telegram.org
 porkbun.com
+portal.qwen.ai
 poseidon.telegram.org
 powersunitedvr.com
 pplx-res.cloudinary.com
@@ -1098,6 +1115,7 @@ rulet.tv
 russianfood.com
 rutracker.org
 s-cdn.anthropic.com
+s16.byteoversea.com
 safeguards.anthropic.com
 sagemaker.com.cn
 sandbox.telegram.org
@@ -1108,6 +1126,8 @@ schema.telegram.org
 scira.ai
 scribd.com
 sdfedpreastus2.oaiusercontent.com
+sdfp-sg.byteoversea.com
+sdfp-va.byteoversea.com
 sdmntpraustraliaeast.oaiusercontent.com
 sdmntprbrazilsouth.oaiusercontent.com
 sdmntprcentralindia.oaiusercontent.com
@@ -1140,6 +1160,8 @@ servd-anthropic-website.b-cdn.net
 server.enterprise.windsurf.com
 server.self-serve.windsurf.com
 server.windsurf.com
+sg-link.byteoversea.com
+sgali-mcs.byteoversea.com
 shara-mail.com
 shop.telegram.org
 shopfacebook.com
@@ -1152,6 +1174,7 @@ snikket.org
 sonyentertainmentnetwork.com
 sora.com
 spankbang.com
+specialoffer.telegram.com
 sportsfacebook.com
 sportstream.com
 srv.nintendo.net
@@ -1159,6 +1182,8 @@ ssh.telegram.org
 staging-real-2.windsurf.com
 staging-test.windsurf.com
 staging.telegram.org
+starling-oversea.byteoversea.com
+starling-sg.byteoversea.com
 static.telegram.org
 static.wixstatic.com
 stats.telegram.org
@@ -1270,10 +1295,13 @@ tiktokvapp.com
 tiktokw.eu
 tiktokw.us
 tiny.cloud
+tnc16-alisg.byteoversea.com
 ton.org
 toncenter.com
 toplayerserver.com
 torg.org
+tos-d-alisg16-up.byteoversea.com
+tos-my16-up.byteoversea.com
 transistor.fm
 translate.telegram.org
 translations.telegram.org
@@ -1283,6 +1311,7 @@ trycloudflare.com
 ttcdn-us.com
 ttlivecdn.com
 ttoverseaus.net
+ttwid-sg.byteoversea.com
 ttwstatic.com
 tunemymusic.com
 turn.livekit.cloud
@@ -1317,6 +1346,8 @@ use.typekit.net
 userbenchmark.com
 usercontent.dev
 utils.docs.rw
+v16-ad.byteoversea.com
+vcs-sg.byteoversea.com
 vecpea.com
 venus.telegram.org
 verify.telegram.org
@@ -1326,6 +1357,7 @@ videodelivery.net
 viewpointsfromfacebook.com
 vine.co
 vivo.com.cn
+vmweb-sg.byteoversea.com
 vod.streamgum.com
 vpnjantit.com
 vrchat.cloud
@@ -1358,6 +1390,7 @@ whyfacebook.com
 windows.telegram.org
 windowsupdate.com
 windsurf.com
+wj.byteoversea.com
 workers.dev
 workplace.com
 workplaceusecases.com
@@ -1365,6 +1398,7 @@ worldhack.com
 wwnd.space
 www-facebook.com
 www.anthropic.com
+www.telegram.com
 www.telegram.org
 www.tiktok.com
 wwwfacebok.com
@@ -1374,6 +1408,7 @@ wwwmfacebook.com
 x.com
 xda-developers.com
 xdaforums.com
+xlog-va.byteoversea.com
 xraycore.org
 yarnpkg.com
 yogalayout.com
