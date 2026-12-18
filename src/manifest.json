@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:44:51.210553+00:00",
+  "generated_at": "2026-12-18T21:58:44.523427+00:00",
   "outputs": [
     {
       "name": "podkop-russia-domains",
@@ -40,11 +40,11 @@
     {
       "name": "podkop-foreign-domains",
       "kind": "domain",
-      "domain_count": 1428,
+      "domain_count": 1420,
       "remote_count": 1145,
       "local_count": 255,
       "resolved_count": 0,
-      "discovered_count": 114,
+      "discovered_count": 106,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/hodca.lst",
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Services/cloudflare.lst",
@@ -97,28 +97,28 @@
             "tiktok.com",
             "windsurf.com"
           ],
-          "added_count": 103,
-          "warnings": [
-            "discovery skipped for telegram.com: Failed to fetch https://urlscan.io/api/v1/search/?q=page.apexDomain:telegram.com&size=100: The read operation timed out"
-          ]
+          "added_count": 106,
+          "warnings": []
         },
         {
           "provider": "crtsh",
           "roots": [
             "forum.openai.com"
           ],
-          "added_count": 11,
-          "warnings": []
+          "added_count": 0,
+          "warnings": [
+            "discovery skipped for forum.openai.com: Failed to fetch https://crt.sh/?q=%25.forum.openai.com&output=json: HTTP Error 502: Bad Gateway"
+          ]
         }
       ]
     },
     {
       "name": "podkop-foreign-subnets",
       "kind": "subnet",
-      "domain_count": 10929,
-      "remote_count": 10338,
+      "domain_count": 10966,
+      "remote_count": 10344,
       "local_count": 436,
-      "resolved_count": 185,
+      "resolved_count": 216,
       "discovered_count": 0,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/cloudfront.lst",
