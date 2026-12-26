@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:54:51.910182+00:00",
+  "generated_at": "2026-12-26T05:52:39.602682+00:00",
   "outputs": [
     {
       "name": "podkop-russia-domains",
@@ -115,10 +115,10 @@
     {
       "name": "podkop-foreign-subnets",
       "kind": "subnet",
-      "domain_count": 10997,
-      "remote_count": 10377,
+      "domain_count": 11022,
+      "remote_count": 10376,
       "local_count": 436,
-      "resolved_count": 214,
+      "resolved_count": 240,
       "discovered_count": 0,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/cloudfront.lst",
