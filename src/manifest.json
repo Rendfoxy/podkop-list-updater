@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:16:03.448589+00:00",
+  "generated_at": "2026-12-27T22:15:50.790431+00:00",
   "outputs": [
     {
       "name": "podkop-russia-domains",
@@ -40,11 +40,11 @@
     {
       "name": "podkop-foreign-domains",
       "kind": "domain",
-      "domain_count": 1387,
+      "domain_count": 1423,
       "remote_count": 1145,
       "local_count": 255,
       "resolved_count": 0,
-      "discovered_count": 73,
+      "discovered_count": 109,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/hodca.lst",
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Services/cloudflare.lst",
@@ -97,12 +97,8 @@
             "tiktok.com",
             "windsurf.com"
           ],
-          "added_count": 73,
-          "warnings": [
-            "discovery skipped for oaiusercontent.com: Failed to fetch https://urlscan.io/api/v1/search/?q=page.apexDomain:oaiusercontent.com&size=100: The read operation timed out",
-            "discovery skipped for qwen.ai: Failed to fetch https://urlscan.io/api/v1/search/?q=page.apexDomain:qwen.ai&size=100: The read operation timed out",
-            "discovery skipped for chatgpt.com: Failed to fetch https://urlscan.io/api/v1/search/?q=page.apexDomain:chatgpt.com&size=100: The read operation timed out"
-          ]
+          "added_count": 109,
+          "warnings": []
         },
         {
           "provider": "crtsh",
@@ -111,7 +107,7 @@
           ],
           "added_count": 0,
           "warnings": [
-            "discovery skipped for forum.openai.com: Failed to fetch https://crt.sh/?q=%25.forum.openai.com&output=json: The read operation timed out"
+            "discovery skipped for forum.openai.com: Failed to fetch https://crt.sh/?q=%25.forum.openai.com&output=json: HTTP Error 502: Bad Gateway"
           ]
         }
       ]
@@ -119,10 +115,10 @@
     {
       "name": "podkop-foreign-subnets",
       "kind": "subnet",
-      "domain_count": 10979,
-      "remote_count": 10376,
+      "domain_count": 11003,
+      "remote_count": 10377,
       "local_count": 436,
-      "resolved_count": 197,
+      "resolved_count": 220,
       "discovered_count": 0,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/cloudfront.lst",
