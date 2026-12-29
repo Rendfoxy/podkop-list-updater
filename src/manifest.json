@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:06:32.159568+00:00",
+  "generated_at": "2026-12-29T19:57:25.359342+00:00",
   "outputs": [
     {
       "name": "podkop-russia-domains",
@@ -40,11 +40,11 @@
     {
       "name": "podkop-foreign-domains",
       "kind": "domain",
-      "domain_count": 1434,
-      "remote_count": 1146,
+      "domain_count": 1439,
+      "remote_count": 1150,
       "local_count": 255,
       "resolved_count": 0,
-      "discovered_count": 119,
+      "discovered_count": 120,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/hodca.lst",
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Services/cloudflare.lst",
@@ -97,10 +97,8 @@
             "tiktok.com",
             "windsurf.com"
           ],
-          "added_count": 108,
-          "warnings": [
-            "discovery skipped for telegram.org: Failed to fetch https://urlscan.io/api/v1/search/?q=page.apexDomain:telegram.org&size=100: The read operation timed out"
-          ]
+          "added_count": 109,
+          "warnings": []
         },
         {
           "provider": "crtsh",
@@ -115,10 +113,10 @@
     {
       "name": "podkop-foreign-subnets",
       "kind": "subnet",
-      "domain_count": 10966,
-      "remote_count": 10354,
+      "domain_count": 11016,
+      "remote_count": 10356,
       "local_count": 436,
-      "resolved_count": 206,
+      "resolved_count": 254,
       "discovered_count": 0,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/cloudfront.lst",
