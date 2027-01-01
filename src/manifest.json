@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:50:23.732124+00:00",
+  "generated_at": "2027-01-01T06:54:07.650050+00:00",
   "outputs": [
     {
       "name": "podkop-russia-domains",
@@ -40,11 +40,11 @@
     {
       "name": "podkop-foreign-domains",
       "kind": "domain",
-      "domain_count": 1428,
+      "domain_count": 1437,
       "remote_count": 1150,
       "local_count": 255,
       "resolved_count": 0,
-      "discovered_count": 109,
+      "discovered_count": 118,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/hodca.lst",
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Services/cloudflare.lst",
@@ -97,7 +97,7 @@
             "tiktok.com",
             "windsurf.com"
           ],
-          "added_count": 109,
+          "added_count": 107,
           "warnings": []
         },
         {
@@ -105,20 +105,18 @@
           "roots": [
             "forum.openai.com"
           ],
-          "added_count": 0,
-          "warnings": [
-            "discovery skipped for forum.openai.com: Failed to fetch https://crt.sh/?q=%25.forum.openai.com&output=json: The read operation timed out"
-          ]
+          "added_count": 11,
+          "warnings": []
         }
       ]
     },
     {
       "name": "podkop-foreign-subnets",
       "kind": "subnet",
-      "domain_count": 11034,
-      "remote_count": 10359,
+      "domain_count": 11015,
+      "remote_count": 10360,
       "local_count": 436,
-      "resolved_count": 269,
+      "resolved_count": 249,
       "discovered_count": 0,
       "remote_sources": [
         "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/cloudfront.lst",
